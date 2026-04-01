@@ -9,7 +9,7 @@
     <meta name="apple-itunes-app" content="app-id=1576832504">
     <link rel="icon" type="image/x-icon" href="https://s13.gifyu.com/images/bveF0.webp">
      <!-- Title and description -->
-    <title>racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal</title>
+    <title>racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal</title>
     <meta name="description" content="racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.">
     <meta name="keywords" content="racingwin, racingwin, BANDAR TOGEL, TOGEL ONLINE, BANDAR TOGEL ONLINE, BANDAR TOGEL RESMI" />
     <link rel="canonical" href="https://racingwin.github.io/">
@@ -17,13 +17,13 @@
     <meta name="google-site-verification" content="iXAdiHuls7-azie2s2O6HNzsDLeZJCZwY7vzmyxDRVw" />
     <!-- /snippets/social-meta-tags.liquid -->
     <meta property="og:type" content="racingwin">
-    <meta property="og:title" content="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal">
-    <meta property="og:image" content="https://s13.gifyu.com/images/bmJCd.webp">
-    <meta property="og:image:secure_url" content="https://s13.gifyu.com/images/bmJCd.webp">
-    <meta property="og:image" content="https://s13.gifyu.com/images/bmJCd.webp">
-    <meta property="og:image:secure_url" content="https://s13.gifyu.com/images/bmJCd.webp">
-    <meta property="og:image" content="https://s13.gifyu.com/images/bmJCd.webp">
-    <meta property="og:image:secure_url" content="https://s13.gifyu.com/images/bmJCd.webp">
+    <meta property="og:title" content="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal">
+    <meta property="og:image" content="https://s13.gifyu.com/images/bmJUT.webp">
+    <meta property="og:image:secure_url" content="https://s13.gifyu.com/images/bmJUT.webp">
+    <meta property="og:image" content="https://s13.gifyu.com/images/bmJUT.webp">
+    <meta property="og:image:secure_url" content="https://s13.gifyu.com/images/bmJUT.webp">
+    <meta property="og:image" content="https://s13.gifyu.com/images/bmJUT.webp">
+    <meta property="og:image:secure_url" content="https://s13.gifyu.com/images/bmJUT.webp">
     <meta property="og:description" content="racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.">
     <meta property="og:price:amount" content="10,000-,">
     <meta property="og:price:currency" content="IDR">
@@ -31,9 +31,9 @@
     <meta property="og:site_name" content="racingwin">
     <meta name="twitter:site" content="@racingwin">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal">
+    <meta name="twitter:title" content="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal">
     <meta name="twitter:description" content="racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.">
-    <meta name="twitter:image" content="https://s13.gifyu.com/images/bmJCd.webp">
+    <meta name="twitter:image" content="https://s13.gifyu.com/images/bmJUT.webp">
     <meta name="twitter:image:width" content="600">
     <meta name="twitter:image:height" content="600">
     <link rel="shortcut icon" href="https://s13.gifyu.com/images/bveF0.webp" type="image/png">
@@ -213,12 +213,12 @@ Shopify.routes.root = "/";</script>
   <link href="https://cdn.shopify.com/extensions/5c1bf460-65bd-4bca-82d0-995a5814b48d/bitlogin-social-login-135/assets/app.css" rel="stylesheet" type="text/css" media="all">
 <link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
 <script>(function(){if ("sendBeacon" in navigator && "performance" in window) {try {var session_token_from_headers = performance.getEntriesByType('navigation')[0].serverTiming.find(x => x.name == '_s').description;} catch {var session_token_from_headers = undefined;}var session_cookie_matches = document.cookie.match(/_shopify_s=([^;]*)/);var session_token_from_cookie = session_cookie_matches && session_cookie_matches.length === 2 ? session_cookie_matches[1] : "";var session_token = session_token_from_headers || session_token_from_cookie || "";function handle_abandonment_event(e) {var entries = performance.getEntries().filter(function(entry) {return /monorail-edge.shopifysvc.com/.test(entry.name);});if (!window.abandonment_tracked && entries.length === 0) {window.abandonment_tracked = true;var currentMs = Date.now();var navigation_start = performance.timing.navigationStart;var payload = {shop_id: 15896833,url: window.location.href,navigation_start,duration: currentMs - navigation_start,session_token,page_type: "product"};window.navigator.sendBeacon("https://monorail-edge.shopifysvc.com/v1/produce", JSON.stringify({schema_id: "online_store_buyer_site_abandonment/1.1",payload: payload,metadata: {event_created_at_ms: currentMs,event_sent_at_ms: currentMs}}));}}window.addEventListener('pagehide', handle_abandonment_event);}}());</script>
-<script id="web-pixels-manager-setup">(function e(e,d,r,n,o){if(void 0===o&&(o={}),!Boolean(null===(a=null===(i=window.Shopify)||void 0===i?void 0:i.analytics)||void 0===a?void 0:a.replayQueue)){var i,a;window.Shopify=window.Shopify||{};var t=window.Shopify;t.analytics=t.analytics||{};var s=t.analytics;s.replayQueue=[],s.publish=function(e,d,r){return s.replayQueue.push([e,d,r]),!0};try{self.performance.mark("wpm:start")}catch(e){}var l=function(){var e={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(13[5-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(13[5-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][||]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/},d=e.modern,r=e.legacy,n=navigator.userAgent;return n.match(d)?"modern":n.match(r)?"legacy":"unknown"}(),u="modern"===l?"modern":"legacy",c=(null!=n?n:{modern:"",legacy:""})[u],f=function(e){return[e.baseUrl,"/wpm","/b",e.hashVersion,"modern"===e.buildTarget?"m":"l",".js"].join("")}({baseUrl:d,hashVersion:r,buildTarget:u}),m=function(e){var d=e.version,r=e.bundleTarget,n=e.surface,o=e.pageUrl,i=e.monorailEndpoint;return{emit:function(e){var a=e.status,t=e.errorMsg,s=(new Date).getTime(),l=JSON.stringify({metadata:{event_sent_at_ms:s},events:[{schema_id:"web_pixels_manager_load/3.1",payload:{version:d,bundle_target:r,page_url:o,status:a,surface:n,error_msg:t},metadata:{event_created_at_ms:s}}]});if(!i)return console&&console.warn&&console.warn("[Web Pixels Manager] No Monorail endpoint provided, skipping logging."),!1;try{return self.navigator.sendBeacon.bind(self.navigator)(i,l)}catch(e){}var u=new XMLHttpRequest;try{return u.open("POST",i,!0),u.setRequestHeader("Content-Type","text/plain"),u.send(l),!0}catch(e){return console&&console.warn&&console.warn("[Web Pixels Manager] Got an unhandled error while logging to Monorail."),!1}}}}({version:r,bundleTarget:l,surface:e.surface,pageUrl:self.location.href,monorailEndpoint:e.monorailEndpoint});try{o.browserTarget=l,function(e){var d=e.src,r=e.async,n=void 0===r||r,o=e.onload,i=e.onerror,a=e.sri,t=e.scriptDataAttributes,s=void 0===t?{}:t,l=document.createElement("script"),u=document.querySelector("head"),c=document.querySelector("body");if(l.async=n,l.src=d,a&&(l.integrity=a,l.crossOrigin="anonymous"),s)for(var f in s)if(Object.prototype.hasOwnProperty.call(s,f))try{l.dataset[f]=s[f]}catch(e){}if(o&&l.addEventListener("load",o),i&&l.addEventListener("error",i),u)u.appendChild(l);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(l)}}({src:f,async:!0,onload:function(){if(!function(){var e,d;return Boolean(null===(d=null===(e=window.Shopify)||void 0===e?void 0:e.analytics)||void 0===d?void 0:d.initialized)}()){var d=window.webPixelsManager.init(e)||void 0;if(d){var r=window.Shopify.analytics;r.replayQueue.forEach((function(e){var r=e[0],n=e[1],o=e[2];d.publishCustomEvent(r,n,o)})),r.replayQueue=[],r.publish=d.publishCustomEvent,r.visitor=d.visitor,r.initialized=!0}}},onerror:function(){return m.emit({status:"failed",errorMsg:"".concat(f," has failed to load")})},sri:function(e){var d=/^sha384-[A-Za-z0-9+/=]+$/;return"string"==typeof e&&d.test(e)}(c)?c:"",scriptDataAttributes:o}),m.emit({status:"loading"})}catch(e){m.emit({status:"failed",errorMsg:(null==e?void 0:e.message)||"Unknown error"})}}})({shopId: 15896833,storefrontBaseUrl: "https://outerbloom.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://monorail-edge.shopifysvc.com/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: [],webPixelsConfigList: [{"id":"870383831","configuration":"{\"accountID\":\"outerbloom1\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"162380e6ffd3e5a2854f1aabf54537bb","type":"APP","apiClientId":32196493313,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"]},{"id":"824574167","configuration":"{\"shop\":\"outerbloom1.myshopify.com\", \"backend\": \"api.bitbybit.studio\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"a3ba46f2364c9db1bf57bc969c3dd935","type":"APP","apiClientId":28314632193,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"]},{"id":"521994455","configuration":"{\"config\":\"{\\\"pixel_id\\\":\\\"G-X26HYP4083\\\",\\\"target_country\\\":\\\"ID\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/YjjSCKiog9gZEMHe74Yp\\\"]},{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/RHfSCK6og9gZEMHe74Yp\\\"]},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/dMv0CKWog9gZEMHe74Yp\\\",\\\"MC-HY9J2ZJTNZ\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/Y2DbCJ-og9gZEMHe74Yp\\\",\\\"MC-HY9J2ZJTNZ\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/xwQ2CKKog9gZEMHe74Yp\\\",\\\"MC-HY9J2ZJTNZ\\\"]},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/i9yRCLGog9gZEMHe74Yp\\\"]},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/T9poCKuog9gZEMHe74Yp\\\"]}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"b2a88bafab3e21179ed38636efcd8a93","type":"APP","apiClientId":1780363,"privacyPurposes":[]},{"id":"236060887","configuration":"{\"pixel_id\":\"165971065669324\",\"pixel_type\":\"facebook_pixel\",\"metaapp_system_user_token\":\"-\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"6d8c3ef0426b37b2a9b717daeb719f58","type":"APP","apiClientId":2329312,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"]},{"id":"62947543","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"1","type":"CUSTOM","privacyPurposes":["MARKETING"],"name":"Meta pixel (migrated)"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0450","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0450","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Outerbloom","paymentSettings":{"currencyCode":"IDR"},"myshopifyDomain":"outerbloom1.myshopify.com","countryCode":"ID","storefrontUrl":"https:\/\/outerbloom.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":835000.0,"currencyCode":"IDR"},"product":{"title":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","vendor":"Outerbloom Florist","id":"8144957800663","untranslatedTitle":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","url":"\/products\/blossom-shine","type":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan."},"id":"44083045826775","image":{"src":"\/\/outerbloom.com\/cdn\/shop\/files\/Blossom-Shine-WM.jpg?v=1695788426"},"sku":"OBVSTF1086","title":"Default Title","untranslatedTitle":"Default Title"}],"purchasingCompany":null},},"https://outerbloom.com/cdn","4f0c5c77w64a73806p128ba08bma5b58f2f",{"modern":"","legacy":""},{"shopId":"15896833","storefrontBaseUrl":"https:\/\/outerbloom.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[]","isMerchantRequest":"false","hashVersion":"4f0c5c77w64a73806p128ba08bma5b58f2f","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":835000.0,\"currencyCode\":\"IDR\"},\"product\":{\"title\":\"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal\",\"vendor\":\"Outerbloom Florist\",\"id\":\"8144957800663\",\"untranslatedTitle\":\"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal\",\"url\":\"\/products\/blossom-shine\",\"type\":\"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.\"},\"id\":\"44083045826775\",\"image\":{\"src\":\"\/\/outerbloom.com\/cdn\/shop\/files\/Blossom-Shine-WM.jpg?v=1695788426\"},\"sku\":\"OBVSTF1086\",\"title\":\"Default Title\",\"untranslatedTitle\":\"Default Title\"}}]]"});</script><script>
+<script id="web-pixels-manager-setup">(function e(e,d,r,n,o){if(void 0===o&&(o={}),!Boolean(null===(a=null===(i=window.Shopify)||void 0===i?void 0:i.analytics)||void 0===a?void 0:a.replayQueue)){var i,a;window.Shopify=window.Shopify||{};var t=window.Shopify;t.analytics=t.analytics||{};var s=t.analytics;s.replayQueue=[],s.publish=function(e,d,r){return s.replayQueue.push([e,d,r]),!0};try{self.performance.mark("wpm:start")}catch(e){}var l=function(){var e={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(13[5-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(13[5-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][||]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/},d=e.modern,r=e.legacy,n=navigator.userAgent;return n.match(d)?"modern":n.match(r)?"legacy":"unknown"}(),u="modern"===l?"modern":"legacy",c=(null!=n?n:{modern:"",legacy:""})[u],f=function(e){return[e.baseUrl,"/wpm","/b",e.hashVersion,"modern"===e.buildTarget?"m":"l",".js"].join("")}({baseUrl:d,hashVersion:r,buildTarget:u}),m=function(e){var d=e.version,r=e.bundleTarget,n=e.surface,o=e.pageUrl,i=e.monorailEndpoint;return{emit:function(e){var a=e.status,t=e.errorMsg,s=(new Date).getTime(),l=JSON.stringify({metadata:{event_sent_at_ms:s},events:[{schema_id:"web_pixels_manager_load/3.1",payload:{version:d,bundle_target:r,page_url:o,status:a,surface:n,error_msg:t},metadata:{event_created_at_ms:s}}]});if(!i)return console&&console.warn&&console.warn("[Web Pixels Manager] No Monorail endpoint provided, skipping logging."),!1;try{return self.navigator.sendBeacon.bind(self.navigator)(i,l)}catch(e){}var u=new XMLHttpRequest;try{return u.open("POST",i,!0),u.setRequestHeader("Content-Type","text/plain"),u.send(l),!0}catch(e){return console&&console.warn&&console.warn("[Web Pixels Manager] Got an unhandled error while logging to Monorail."),!1}}}}({version:r,bundleTarget:l,surface:e.surface,pageUrl:self.location.href,monorailEndpoint:e.monorailEndpoint});try{o.browserTarget=l,function(e){var d=e.src,r=e.async,n=void 0===r||r,o=e.onload,i=e.onerror,a=e.sri,t=e.scriptDataAttributes,s=void 0===t?{}:t,l=document.createElement("script"),u=document.querySelector("head"),c=document.querySelector("body");if(l.async=n,l.src=d,a&&(l.integrity=a,l.crossOrigin="anonymous"),s)for(var f in s)if(Object.prototype.hasOwnProperty.call(s,f))try{l.dataset[f]=s[f]}catch(e){}if(o&&l.addEventListener("load",o),i&&l.addEventListener("error",i),u)u.appendChild(l);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(l)}}({src:f,async:!0,onload:function(){if(!function(){var e,d;return Boolean(null===(d=null===(e=window.Shopify)||void 0===e?void 0:e.analytics)||void 0===d?void 0:d.initialized)}()){var d=window.webPixelsManager.init(e)||void 0;if(d){var r=window.Shopify.analytics;r.replayQueue.forEach((function(e){var r=e[0],n=e[1],o=e[2];d.publishCustomEvent(r,n,o)})),r.replayQueue=[],r.publish=d.publishCustomEvent,r.visitor=d.visitor,r.initialized=!0}}},onerror:function(){return m.emit({status:"failed",errorMsg:"".concat(f," has failed to load")})},sri:function(e){var d=/^sha384-[A-Za-z0-9+/=]+$/;return"string"==typeof e&&d.test(e)}(c)?c:"",scriptDataAttributes:o}),m.emit({status:"loading"})}catch(e){m.emit({status:"failed",errorMsg:(null==e?void 0:e.message)||"Unknown error"})}}})({shopId: 15896833,storefrontBaseUrl: "https://outerbloom.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://monorail-edge.shopifysvc.com/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: [],webPixelsConfigList: [{"id":"870383831","configuration":"{\"accountID\":\"outerbloom1\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"162380e6ffd3e5a2854f1aabf54537bb","type":"APP","apiClientId":32196493313,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"]},{"id":"824574167","configuration":"{\"shop\":\"outerbloom1.myshopify.com\", \"backend\": \"api.bitbybit.studio\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"a3ba46f2364c9db1bf57bc969c3dd935","type":"APP","apiClientId":28314632193,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"]},{"id":"521994455","configuration":"{\"config\":\"{\\\"pixel_id\\\":\\\"G-X26HYP4083\\\",\\\"target_country\\\":\\\"ID\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/YjjSCKiog9gZEMHe74Yp\\\"]},{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/RHfSCK6og9gZEMHe74Yp\\\"]},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/dMv0CKWog9gZEMHe74Yp\\\",\\\"MC-HY9J2ZJTNZ\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/Y2DbCJ-og9gZEMHe74Yp\\\",\\\"MC-HY9J2ZJTNZ\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/xwQ2CKKog9gZEMHe74Yp\\\",\\\"MC-HY9J2ZJTNZ\\\"]},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/i9yRCLGog9gZEMHe74Yp\\\"]},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":[\\\"G-X26HYP4083\\\",\\\"AW-11020267329\\\/T9poCKuog9gZEMHe74Yp\\\"]}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"b2a88bafab3e21179ed38636efcd8a93","type":"APP","apiClientId":1780363,"privacyPurposes":[]},{"id":"236060887","configuration":"{\"pixel_id\":\"165971065669324\",\"pixel_type\":\"facebook_pixel\",\"metaapp_system_user_token\":\"-\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"6d8c3ef0426b37b2a9b717daeb719f58","type":"APP","apiClientId":2329312,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"]},{"id":"62947543","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"1","type":"CUSTOM","privacyPurposes":["MARKETING"],"name":"Meta pixel (migrated)"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0450","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0450","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Outerbloom","paymentSettings":{"currencyCode":"IDR"},"myshopifyDomain":"outerbloom1.myshopify.com","countryCode":"ID","storefrontUrl":"https:\/\/outerbloom.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":835000.0,"currencyCode":"IDR"},"product":{"title":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","vendor":"Outerbloom Florist","id":"8144957800663","untranslatedTitle":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","url":"\/products\/blossom-shine","type":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan."},"id":"44083045826775","image":{"src":"\/\/outerbloom.com\/cdn\/shop\/files\/Blossom-Shine-WM.jpg?v=1695788426"},"sku":"OBVSTF1086","title":"Default Title","untranslatedTitle":"Default Title"}],"purchasingCompany":null},},"https://outerbloom.com/cdn","4f0c5c77w64a73806p128ba08bma5b58f2f",{"modern":"","legacy":""},{"shopId":"15896833","storefrontBaseUrl":"https:\/\/outerbloom.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[]","isMerchantRequest":"false","hashVersion":"4f0c5c77w64a73806p128ba08bma5b58f2f","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":835000.0,\"currencyCode\":\"IDR\"},\"product\":{\"title\":\"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal\",\"vendor\":\"Outerbloom Florist\",\"id\":\"8144957800663\",\"untranslatedTitle\":\"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal\",\"url\":\"\/products\/blossom-shine\",\"type\":\"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.\"},\"id\":\"44083045826775\",\"image\":{\"src\":\"\/\/outerbloom.com\/cdn\/shop\/files\/Blossom-Shine-WM.jpg?v=1695788426\"},\"sku\":\"OBVSTF1086\",\"title\":\"Default Title\",\"untranslatedTitle\":\"Default Title\"}}]]"});</script><script>
   window.ShopifyAnalytics = window.ShopifyAnalytics || {};
   window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
   window.ShopifyAnalytics.meta.currency = 'IDR';
   var meta = {"product":{"id":8144957800663,"gid":"gid:\/\/shopify\/Product\/8144957800663","vendor":"Outerbloom Florist","type":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.","variants":[{"id":44083045826775,"price":1000000
-  ,"name":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","public_title":null,"sku":"OBVSTF1086"}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":8144957800663}};
+  ,"name":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","public_title":null,"sku":"OBVSTF1086"}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":8144957800663}};
   for (var attr in meta) {
     window.ShopifyAnalytics.meta[attr] = meta[attr];
   }
@@ -370,8 +370,8 @@ Shopify.routes.root = "/";</script>
       var token = match? match[1]: undefined;
       if (!hasLoggedConversion(token)) {
         setCookieIfConversion(token);
-        window.ShopifyAnalytics.lib.track("Viewed Product",{"currency":"IDR","variantId":44083045826775,"productId":8144957800663,"productGid":"gid:\/\/shopify\/Product\/8144957800663","name":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","price":"835000.00","sku":"OBVSTF1086","brand":"Outerbloom Florist","variant":null,"category":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.","nonInteraction":true,"remote":false},undefined,undefined,{"shopifyEmitted":true});
-      window.ShopifyAnalytics.lib.track("monorail:\/\/trekkie_storefront_viewed_product\/1.1",{"currency":"IDR","variantId":44083045826775,"productId":8144957800663,"productGid":"gid:\/\/shopify\/Product\/8144957800663","name":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","price":"835000.00","sku":"OBVSTF1086","brand":"Outerbloom Florist","variant":null,"category":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.","nonInteraction":true,"remote":false,"referer":"https:\/\/outerbloom.com\/products\/blossom-shine"});
+        window.ShopifyAnalytics.lib.track("Viewed Product",{"currency":"IDR","variantId":44083045826775,"productId":8144957800663,"productGid":"gid:\/\/shopify\/Product\/8144957800663","name":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","price":"835000.00","sku":"OBVSTF1086","brand":"Outerbloom Florist","variant":null,"category":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.","nonInteraction":true,"remote":false},undefined,undefined,{"shopifyEmitted":true});
+      window.ShopifyAnalytics.lib.track("monorail:\/\/trekkie_storefront_viewed_product\/1.1",{"currency":"IDR","variantId":44083045826775,"productId":8144957800663,"productGid":"gid:\/\/shopify\/Product\/8144957800663","name":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","price":"835000.00","sku":"OBVSTF1086","brand":"Outerbloom Florist","variant":null,"category":"racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.","nonInteraction":true,"remote":false,"referer":"https:\/\/outerbloom.com\/products\/blossom-shine"});
       }
     });
 
@@ -451,7 +451,7 @@ Shopify.routes.root = "/";</script>
     
     
     <div class="notification__message text-center">
-      <p><a href="https://racingwin.github.io/" title="racingwin">racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal</a></p>
+      <p><a href="https://racingwin.github.io/" title="racingwin">racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal</a></p>
     </div>
   </div>
 </div>
@@ -1961,8 +1961,8 @@ Shopify.routes.root = "/";</script>
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal",
-  "image": "https://s13.gifyu.com/images/bmJCd.webp",
+  "name": "racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal",
+  "image": "https://s13.gifyu.com/images/bmJUT.webp",
   "description": "racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.",
   "brand": {
     "@type": "Brand",
@@ -2055,7 +2055,7 @@ Shopify.routes.root = "/";</script>
     {
       "@type": "ListItem",
       "position": 6,
-      "name": "racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal",
+      "name": "racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal",
       "item": "https://racingwin.github.io/"
     }
   ]
@@ -2135,11 +2135,11 @@ Shopify.routes.root = "/";</script>
 {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": "racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal",
+  "name": "racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal",
   "description": "racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.",
   "thumbnailUrl": [
-    "https://s13.gifyu.com/images/bmJCd.webp",
-    "https://s13.gifyu.com/images/bmJCd.webp"
+    "https://s13.gifyu.com/images/bmJUT.webp",
+    "https://s13.gifyu.com/images/bmJUT.webp"
   ],
   "uploadDate": "2024-09-28T04:19:10-04:00",
   "duration": "PT168",
@@ -2171,7 +2171,7 @@ Shopify.routes.root = "/";</script>
       "@id": "https://racingwin.github.io//#org",
       "name": "racingwin",
       "url": "https://racingwin.github.io/",
-      "logo": "https://s13.gifyu.com/images/bmJCd.webp"
+      "logo": "https://s13.gifyu.com/images/bmJUT.webp"
     },
     {
       "@type": "WebSite",
@@ -2216,7 +2216,7 @@ Shopify.routes.root = "/";</script>
 
 <div class="product-standing-flower" data-product-type="flowerBoard">
   <meta itemprop="url" content="https://racingwin.github.io/">
-  <meta itemprop="image" content="https://s13.gifyu.com/images/bmJCd.webp">
+  <meta itemprop="image" content="https://s13.gifyu.com/images/bmJUT.webp">
 
   
   
@@ -2238,15 +2238,15 @@ Shopify.routes.root = "/";</script>
                   <li class="swiper-slide" data-type="image">
                     <a
                       href="files/Blossom-Shine-WM.jpg"
-                      data-standard="https://s13.gifyu.com/images/bmJCd.webp"
+                      data-standard="https://s13.gifyu.com/images/bmJUT.webp"
                       data-image="files/Blossom-Shine-WM.jpg"
                       data-position="1"
                       class="product-single__thumbnail"
                     >
                       <img
                         class="lazyload w-100"
-                        src="https://s13.gifyu.com/images/bmJCd.webp"
-                        alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                        src="https://s13.gifyu.com/images/bmJUT.webp"
+                        alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                         width=""
                         height=""
                       >
@@ -2258,16 +2258,16 @@ Shopify.routes.root = "/";</script>
 
                   <li class="swiper-slide" data-type="image">
                     <a
-                      href="https://s13.gifyu.com/images/bmJCd.webp"
-                      data-standard="https://s13.gifyu.com/images/bmJCd.webp"
-                      data-image="https://s13.gifyu.com/images/bmJCd.webp"
+                      href="https://s13.gifyu.com/images/bmJUT.webp"
+                      data-standard="https://s13.gifyu.com/images/bmJUT.webp"
+                      data-image="https://s13.gifyu.com/images/bmJUT.webp"
                       data-position="2"
                       class="product-single__thumbnail"
                     >
                       <img
                         class="lazyload w-100"
-                        src="https://s13.gifyu.com/images/bmJCd.webp"
-                        alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                        src="https://s13.gifyu.com/images/bmJUT.webp"
+                        alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                         width=""
                         height=""
                       >
@@ -2280,15 +2280,15 @@ Shopify.routes.root = "/";</script>
                   <li class="swiper-slide" data-type="image">
                     <a
                       href="files/Blossom-Shine_3-WM.jpg"
-                      data-standard="https://s13.gifyu.com/images/bmJCd.webp"
+                      data-standard="https://s13.gifyu.com/images/bmJUT.webp"
                       data-image="files/Blossom-Shine_3-WM.jpg"
                       data-position="3"
                       class="product-single__thumbnail"
                     >
                       <img
                         class="lazyload w-100"
-                        src="https://s13.gifyu.com/images/bmJCd.webp"
-                        alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                        src="https://s13.gifyu.com/images/bmJUT.webp"
+                        alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                         width=""
                         height=""
                       >
@@ -2301,15 +2301,15 @@ Shopify.routes.root = "/";</script>
                   <li class="swiper-slide" data-type="image">
                     <a
                       href="files/Blossom-Shine_4.jpg"
-                      data-standard="https://s13.gifyu.com/images/bmJCd.webp"
+                      data-standard="https://s13.gifyu.com/images/bmJUT.webp"
                       data-image="files/Blossom-Shine_4.jpg"
                       data-position="4"
                       class="product-single__thumbnail"
                     >
                       <img
                         class="lazyload w-100"
-                        src="https://s13.gifyu.com/images/bmJCd.webp"
-                        alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                        src="https://s13.gifyu.com/images/bmJUT.webp"
+                        alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                         width=""
                         height=""
                       >
@@ -2334,10 +2334,10 @@ Shopify.routes.root = "/";</script>
   
 
   <div class="easyzoom easyzoom--overlay easyzoom--with-thumbnails">
-    <a href="https://s13.gifyu.com/images/bmJCd.webp">
+    <a href="https://s13.gifyu.com/images/bmJUT.webp">
       <img
-        src="https://s13.gifyu.com/images/bmJCd.webp"
-        alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+        src="https://s13.gifyu.com/images/bmJUT.webp"
+        alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
         id="ProductPhotoImg"
         class="lazyload"
       >
@@ -2366,9 +2366,9 @@ Shopify.routes.root = "/";</script>
               
                 <img
                   class="swiper-lazy"
-                  src="https://s13.gifyu.com/images/bmJCd.webp"
-                  data-src="https://s13.gifyu.com/images/bmJCd.webp"
-                  alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                  src="https://s13.gifyu.com/images/bmJUT.webp"
+                  data-src="https://s13.gifyu.com/images/bmJUT.webp"
+                  alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                   width=""
                   height=""
                 >
@@ -2380,9 +2380,9 @@ Shopify.routes.root = "/";</script>
               
                 <img
                   class="swiper-lazy"
-                  src="https://s13.gifyu.com/images/bmJCd.webp"
-                  data-src="https://s13.gifyu.com/images/bmJCd.webp"
-                  alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                  src="https://s13.gifyu.com/images/bmJUT.webp"
+                  data-src="https://s13.gifyu.com/images/bmJUT.webp"
+                  alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                   width=""
                   height=""
                 >
@@ -2394,9 +2394,9 @@ Shopify.routes.root = "/";</script>
               
                 <img
                   class="swiper-lazy"
-                  src="https://s13.gifyu.com/images/bmJCd.webp"
-                  data-src="https://s13.gifyu.com/images/bmJCd.webp"
-                  alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                  src="https://s13.gifyu.com/images/bmJUT.webp"
+                  data-src="https://s13.gifyu.com/images/bmJUT.webp"
+                  alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                   width=""
                   height=""
                 >
@@ -2408,9 +2408,9 @@ Shopify.routes.root = "/";</script>
               
                 <img
                   class="swiper-lazy"
-                  src="https://s13.gifyu.com/images/bmJCd.webp"
-                  data-src="https://s13.gifyu.com/images/bmJCd.webp"
-                  alt="racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal"
+                  src="https://s13.gifyu.com/images/bmJUT.webp"
+                  data-src="https://s13.gifyu.com/images/bmJUT.webp"
+                  alt="racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal"
                   width=""
                   height=""
                 >
@@ -2668,7 +2668,7 @@ Shopify.routes.root = "/";</script>
   .product-meta--review {margin-top:10px}
   .freeship * {font-size: 14px !important;font-style: normal;}
 </style>
-<h1 itemprop="name" class="mb-2" style="color: rgb(255 0 0); font-weight: bold;">racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal</h1>
+<h1 itemprop="name" class="mb-2" style="color: rgb(255 0 0); font-weight: bold;">racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal</h1>
 
 <div itemprop="offers" itemscope itemtype="http://schema.org/Offer">
   <meta itemprop="priceCurrency" content="IDR">
@@ -4552,7 +4552,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-10 align-self-center">
               <div class="row pl-3">
                 <div class="col-12 col-lg-7">
-                  <span class="titleCartPopup text-uppercase">racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal</span>
+                  <span class="titleCartPopup text-uppercase">racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal</span>
                 </div>
                 <div class="d-flex justify-content-end col-12 col-lg-5">
                   <span class="deleteCartPopup hide">Delete</span>
@@ -4638,7 +4638,7 @@ document.addEventListener('DOMContentLoaded', function() {
   shareButton.addEventListener('click', () => {
     if (navigator.share) {
       navigator.share({
-        title: "racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal",
+        title: "racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal",
         url: "/products/blossom-shine",
         text: 'Check out this page!'
       })
@@ -7071,7 +7071,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   <script type="application/json" id="ProductJson-Product">
         
-        {"id":8144957800663,"title":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","handle":"blossom-shine","description":"\u003cul\u003e\n\u003cli\u003e\u003cstrong\u003eracingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan."}
+        {"id":8144957800663,"title":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","handle":"blossom-shine","description":"\u003cul\u003e\n\u003cli\u003e\u003cstrong\u003eracingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan."}
   </script>
   
     <script type="application/json" id="VariantJson-Product">
@@ -7152,7 +7152,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 
-{"id":8144957800663,"title":"racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal","handle":"blossom-shine","description":"\u003cul\u003e\n\u003cli\u003e\u003cstrong\u003eracingwin jadi pilihan banyak pemain karena nyediain pasaran togel resmi yang lengkap, update result cepat, dan fitur keamanan yang bikin main lebih nyaman. Platform ini dirancang biar pengguna gampang akses data, cek pola, dan main tanpa ribet. Semua layanan dibuat stabil, responsif, dan jelas, cocok buat yang butuh tempat main dengan informasi valid,tampilan rapi, serta pengalaman yang konsisten tiap hari."},
+{"id":8144957800663,"title":"racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal","handle":"blossom-shine","description":"\u003cul\u003e\n\u003cli\u003e\u003cstrong\u003eracingwin jadi pilihan banyak pemain karena nyediain pasaran togel resmi yang lengkap, update result cepat, dan fitur keamanan yang bikin main lebih nyaman. Platform ini dirancang biar pengguna gampang akses data, cek pola, dan main tanpa ribet. Semua layanan dibuat stabil, responsif, dan jelas, cocok buat yang butuh tempat main dengan informasi valid,tampilan rapi, serta pengalaman yang konsisten tiap hari."},
         onVariantSelected: selectCallback,
         enableHistoryState: true
       });
@@ -7187,7 +7187,7 @@ document.addEventListener('DOMContentLoaded', function() {
 },
 "sku": "8144957800663",
 "gtin13": "Jawa",
-"name": "racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal",
+"name": "racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal",
 "description": "racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.",
 "category": "racingwin Game 4D resmi menawarkan berbagai fitur menarik yang membuat permainan semakin seru. Dengan pilihan game yang beragam, pemain dapat menikmati pengalaman bermain yang tidak membosankan.",
 "url": "https://racingwin.github.io/",
@@ -7195,7 +7195,7 @@ document.addEventListener('DOMContentLoaded', function() {
 "@type": "ImageObject",
 "url": "https://s13.gifyu.com/images/bveF0.webp",
 "image": "https://s13.gifyu.com/images/bveF0.webp",
-"name": "racingwin ||Game 4D Resmi & QRIS Terpercaya untuk Pengalaman Maksimal",
+"name": "racingwin ||Game 4D Resmi & Game QRIS Terpercaya untuk Hoki Maksimal",
 "width": 1024,
 "height": 1024
 }
